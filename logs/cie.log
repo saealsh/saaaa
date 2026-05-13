@@ -1,0 +1,1193 @@
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_health_endpoint0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_info_endpoint0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_list_calls_empty0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_list_calls_populated0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_get_call_details0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_get_missing_call0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_get_call_entities0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_get_call_events_empty0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_empty_graph0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_populated_graph0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_graph_summary0/data
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:22 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_submit_review_for_entity0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_review_persists_in_entity0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_list_pending_reviews0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_list_pending_excludes_rev0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_report_summary0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | WARNING  | src.api.orchestrator:_run_diarization:171 | diarization فشلت (تعذّر قراءة /tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav: Error opening '/tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.)، نتابع بدونها
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: C-7e79ea3ae003.wav (call_id=C-7e79ea3ae003)
+2026-05-13 07:00:23 | ERROR    | src.api.orchestrator:_run_asr:228 | ASR فشلت: تعذّر قراءة /tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav: Error opening '/tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.
+2026-05-13 07:00:23 | ERROR    | src.api.orchestrator:_run_pipeline:129 | ❌ فشل pipeline لـ C-7e79ea3ae003: تعذّر قراءة /tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav: Error opening '/tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.
+2026-05-13 07:00:23 | ERROR    | src.api.orchestrator:_run_pipeline:130 | Traceback (most recent call last):
+  File "/tmp/cie_deep/cie/src/audio/io.py", line 112, in load_and_normalize
+    audio, sr = sf.read(str(path), dtype="float32", always_2d=False)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/soundfile.py", line 305, in read
+    with SoundFile(file, 'r', samplerate, channels,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/soundfile.py", line 690, in __init__
+    self._file = self._open(file, mode_int, closefd)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/soundfile.py", line 1265, in _open
+    raise LibsndfileError(err, prefix="Error opening {0!r}: ".format(self.name))
+soundfile.LibsndfileError: Error opening '/tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/cie_deep/cie/src/api/orchestrator.py", line 99, in _run_pipeline
+    transcript = self._run_asr(audio_path, call_id, diarization_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/api/orchestrator.py", line 209, in _run_asr
+    result = transcribe_file(
+             ^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/asr/pipeline.py", line 152, in transcribe_file
+    audio, sr = load_and_normalize(file_path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/audio/io.py", line 114, in load_and_normalize
+    raise AudioLoadError(f"تعذّر قراءة {path}: {e}") from e
+src.audio.io.AudioLoadError: تعذّر قراءة /tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav: Error opening '/tmp/pytest-of-root/pytest-53/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.
+
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_upload_rejects_unsupporte0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_upload_empty_file0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_list_speakers_empty0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_missing_speaker0/data
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:23 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:23 | INFO     | src.asr.alignment:align_transcript_with_speakers:284 | لا توجد طوابع كلمات، استخدام التطابق على مستوى القطعة
+2026-05-13 07:00:23 | INFO     | src.asr.alignment:align_transcript_with_speakers:284 | لا توجد طوابع كلمات، استخدام التطابق على مستوى القطعة
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • json: /tmp/pytest-of-root/pytest-53/test_exports_all_formats0/out.json
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • txt: /tmp/pytest-of-root/pytest-53/test_exports_all_formats0/out.txt
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • srt: /tmp/pytest-of-root/pytest-53/test_exports_all_formats0/out.srt
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • vtt: /tmp/pytest-of-root/pytest-53/test_exports_all_formats0/out.vtt
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • csv: /tmp/pytest-of-root/pytest-53/test_exports_all_formats0/out.csv
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • demo: /tmp/pytest-of-root/pytest-53/test_exports_all_formats0/out.demo.json
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • json: /tmp/pytest-of-root/pytest-53/test_json_is_valid0/out.json
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • srt: /tmp/pytest-of-root/pytest-53/test_srt_format0/out.srt
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • vtt: /tmp/pytest-of-root/pytest-53/test_vtt_format0/out.vtt
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • demo: /tmp/pytest-of-root/pytest-53/test_demo_format_matches_seed_0/out.demo.json
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • txt: /tmp/pytest-of-root/pytest-53/test_txt_format_readable0/out.txt
+2026-05-13 07:00:23 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • csv: /tmp/pytest-of-root/pytest-53/test_csv_has_header_and_rows0/out.csv
+2026-05-13 07:00:23 | WARNING  | src.asr.export:export_aligned_transcript:191 | صيغة غير معروفة: invented
+2026-05-13 07:00:23 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:23 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 2 قطعة، ثقة 85.00%
+2026-05-13 07:00:23 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:23 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-11.0, peak=-11.0, threshold=-35.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 3 قطعة
+2026-05-13 07:00:25 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 2 متحدث، 2 قطعة
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 2 قطعة، ثقة 85.00%
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-11.0, peak=-11.0, threshold=-35.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 3 قطعة
+2026-05-13 07:00:25 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 2 متحدث، 2 قطعة
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 2 قطعة، ثقة 85.00%
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-11.0, peak=-11.0, threshold=-35.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 3 قطعة
+2026-05-13 07:00:25 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 2 متحدث، 2 قطعة
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 0 قطعة، ثقة 0.00%
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 0 متحدث، 0 قطعة
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:25 | INFO     | src.asr.alignment:align_transcript_with_speakers:284 | لا توجد طوابع كلمات، استخدام التطابق على مستوى القطعة
+2026-05-13 07:00:25 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 0 سطر نهائي
+2026-05-13 07:00:25 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-53/test_saves_and_reads_back0/out.wav (1.00ث، 16000Hz, 16-bit)
+2026-05-13 07:00:25 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-53/test_clips_out_of_range0/clipped.wav (0.00ث، 16000Hz, 16-bit)
+2026-05-13 07:00:25 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-53/test_good_file_passes0/out/good.wav (2.80ث، 16000Hz, 16-bit)
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-7.7, threshold=-194.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-53/test_silent_file_warning0/out/silent.wav (2.00ث، 16000Hz, 16-bit)
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-200.0, threshold=-35.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-7.7, threshold=-194.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-53/test_report_to_dict_serializab0/out/good.wav (2.80ث، 16000Hz, 16-bit)
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-7.7, threshold=-194.0 dB
+2026-05-13 07:00:25 | INFO     | src.audio.pipeline:process_directory:202 | معالجة 2 ملف من /tmp/pytest-of-root/pytest-53/test_processes_multiple_files0/in
+2026-05-13 07:00:25 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-53/test_processes_multiple_files0/out/silent.wav (2.00ث، 16000Hz, 16-bit)
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-200.0, threshold=-35.0 dB
+2026-05-13 07:00:25 | INFO     | src.audio.pipeline:process_directory:213 |   ⚠️ silent.wav (2.0ث)
+2026-05-13 07:00:25 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-53/test_processes_multiple_files0/out/good.wav (2.80ث، 16000Hz, 16-bit)
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-7.7, threshold=-194.0 dB
+2026-05-13 07:00:25 | INFO     | src.audio.pipeline:process_directory:213 |   ✅ good.wav (2.8ث)
+2026-05-13 07:00:25 | WARNING  | src.audio.pipeline:process_directory:199 | لا ملفات صوتية في /tmp/pytest-of-root/pytest-53/test_empty_directory0/empty
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-200.0, threshold=-35.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.1, peak=-9.0, threshold=-35.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-9.0, threshold=-194.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.1, peak=-9.0, threshold=-35.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-13.7, threshold=-194.0 dB
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-46.1, peak=-29.0, threshold=-40.1 dB
+2026-05-13 07:00:25 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.1, peak=-9.0, threshold=-35.0 dB
+2026-05-13 07:00:25 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:25 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:25 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_index_served0/data
+2026-05-13 07:00:25 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:25 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:25 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:25 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_index_includes_api_client0/data
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_index_includes_shared0/data
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_all_pages_served0/data
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_assets_served0/data
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_styles_served0/data
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_reviews_page_loads0/data
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-53/test_api_endpoints_still_work0/data
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:00:26 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:00:26 | WARNING  | src.diarization.clustering:agglomerative_cluster:84 | n_clusters=100 > عدد القطع 10، نستخدم 10
+2026-05-13 07:00:26 | DEBUG    | src.diarization.clustering:spectral_cluster:147 | Spectral: عدد المجموعات المُقدَّر = 3
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 5 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 5 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-200.0, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-10.1, peak=-9.4, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 3 متحدثاً من 4 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = SPK_02
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:00:26 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = A
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = B
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_03 = C
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = A
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = B
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_03 = C
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = X
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = SPK_02
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:00:26 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-53/test_save_and_load0/registry.json
+2026-05-13 07:00:26 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = A
+2026-05-13 07:00:26 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = B
+2026-05-13 07:00:26 | WARNING  | src.kg.backends:add_edge:104 | عقدة هدف غير موجودة: p_missing
+2026-05-13 07:00:26 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-53/test_save_and_load1/g.json
+2026-05-13 07:00:26 | INFO     | src.kg.backends:load:266 | حُمِّل الرسم: 2 عقدة، 1 علاقة
+2026-05-13 07:00:26 | INFO     | src.kg.builder:ingest_directory:414 | ⏳ ابتلاع call_0.nlp.json
+2026-05-13 07:00:26 | INFO     | src.kg.builder:ingest_directory:414 | ⏳ ابتلاع call_1.nlp.json
+2026-05-13 07:00:26 | INFO     | src.kg.builder:ingest_directory:414 | ⏳ ابتلاع call_2.nlp.json
+2026-05-13 07:00:26 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 7 عقدة، 4 رابط → /tmp/pytest-of-root/pytest-53/test_export_creates_file0/demo.json
+2026-05-13 07:00:26 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 7 عقدة، 4 رابط → /tmp/pytest-of-root/pytest-53/test_nodes_have_color0/demo.json
+2026-05-13 07:00:26 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 7 عقدة، 4 رابط → /tmp/pytest-of-root/pytest-53/test_links_have_label0/demo.json
+2026-05-13 07:00:26 | INFO     | src.kg.export:export_to_cytoscape:162 | تم التصدير بصيغة Cytoscape → /tmp/pytest-of-root/pytest-53/test_cytoscape_format0/cyto.json
+2026-05-13 07:00:26 | INFO     | src.kg.export:export_to_dot:205 | تم التصدير بصيغة DOT → /tmp/pytest-of-root/pytest-53/test_dot_format0/g.dot
+2026-05-13 07:00:26 | INFO     | src.ingestion.manifest:save_manifest:141 | حُفظ السجل: manifest.json (2 مقطع، 0.00 ساعة)
+2026-05-13 07:00:26 | INFO     | src.ingestion.manifest:save_manifest:141 | حُفظ السجل: m.json (1 مقطع، 0.00 ساعة)
+2026-05-13 07:00:26 | WARNING  | src.ingestion.manifest:merge_manifests:184 | تم تجاهل مقطع مكرر: a
+2026-05-13 07:00:28 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:00:29 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:00:29 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:00:29 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:00:29 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:00:29 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:29 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:00:29 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:00:29 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:29 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:00:30 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:00:30 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:00:30 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:30 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:00:30 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:00:30 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:00:30 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:30 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:00:30 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:00:31 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:00:31 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:31 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:00:31 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:00:31 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:00:31 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:31 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:00:31 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:00:31 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:31 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:31 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:31 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-53/test_orchestrator_runs_to_comp0/data/diarized/registry.json
+2026-05-13 07:00:31 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:00:31 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-TEST)
+2026-05-13 07:00:31 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:31 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:00:31 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:31 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:31 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:31 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:00:31 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:31 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:31 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:32 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:32 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-53/test_orchestrator_runs_to_comp0/data/kg/graph.json
+2026-05-13 07:00:32 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-53/test_orchestrator_runs_to_comp0/data/kg/graph_demo.json
+2026-05-13 07:00:32 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-TEST (job=job_20260513_070031_C-TEST)
+2026-05-13 07:00:32 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:32 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:32 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:32 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-53/test_transcript_segments_saved0/data/diarized/registry.json
+2026-05-13 07:00:32 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-SEG)
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:32 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:32 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:32 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:32 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:32 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-53/test_transcript_segments_saved0/data/kg/graph.json
+2026-05-13 07:00:32 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-53/test_transcript_segments_saved0/data/kg/graph_demo.json
+2026-05-13 07:00:32 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-SEG (job=job_20260513_070032_C-SEG)
+2026-05-13 07:00:32 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.1, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:00:32 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:32 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:32 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-53/test_nlp_runs_after_asr0/data/diarized/registry.json
+2026-05-13 07:00:32 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-NLP)
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:32 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.1, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:00:32 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:32 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:32 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:32 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-53/test_nlp_runs_after_asr0/data/kg/graph.json
+2026-05-13 07:00:32 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-53/test_nlp_runs_after_asr0/data/kg/graph_demo.json
+2026-05-13 07:00:32 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-NLP (job=job_20260513_070032_C-NLP)
+2026-05-13 07:00:32 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:32 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:32 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:32 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-53/test_kg_built_after_nlp0/data/diarized/registry.json
+2026-05-13 07:00:32 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-KG)
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:32 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:32 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:32 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:32 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:32 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-53/test_kg_built_after_nlp0/data/kg/graph.json
+2026-05-13 07:00:32 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-53/test_kg_built_after_nlp0/data/kg/graph_demo.json
+2026-05-13 07:00:32 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-KG (job=job_20260513_070032_C-KG)
+2026-05-13 07:00:32 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:00:32 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:32 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:32 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-53/test_call_summary_works_after_0/data/diarized/registry.json
+2026-05-13 07:00:32 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-SUM)
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:32 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:00:32 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:32 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:33 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:33 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:33 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-53/test_call_summary_works_after_0/data/kg/graph.json
+2026-05-13 07:00:33 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-53/test_call_summary_works_after_0/data/kg/graph_demo.json
+2026-05-13 07:00:33 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-SUM (job=job_20260513_070032_C-SUM)
+2026-05-13 07:00:33 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:33 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:33 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:33 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-53/test_job_status_transitions0/data/diarized/registry.json
+2026-05-13 07:00:33 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-JOB)
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:33 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:33 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:33 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:33 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:33 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-53/test_job_status_transitions0/data/kg/graph.json
+2026-05-13 07:00:33 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-53/test_job_status_transitions0/data/kg/graph_demo.json
+2026-05-13 07:00:33 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-JOB (job=job_20260513_070033_C-JOB)
+2026-05-13 07:00:33 | WARNING  | src.api.orchestrator:_run_diarization:171 | diarization فشلت (الملف غير موجود: /tmp/pytest-of-root/pytest-53/test_missing_audio_file_fails_0/missing.wav)، نتابع بدونها
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: missing.wav (call_id=C-MISS)
+2026-05-13 07:00:33 | ERROR    | src.api.orchestrator:_run_asr:228 | ASR فشلت: الملف غير موجود: /tmp/pytest-of-root/pytest-53/test_missing_audio_file_fails_0/missing.wav
+2026-05-13 07:00:33 | ERROR    | src.api.orchestrator:_run_pipeline:129 | ❌ فشل pipeline لـ C-MISS: الملف غير موجود: /tmp/pytest-of-root/pytest-53/test_missing_audio_file_fails_0/missing.wav
+2026-05-13 07:00:33 | ERROR    | src.api.orchestrator:_run_pipeline:130 | Traceback (most recent call last):
+  File "/tmp/cie_deep/cie/src/api/orchestrator.py", line 99, in _run_pipeline
+    transcript = self._run_asr(audio_path, call_id, diarization_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/api/orchestrator.py", line 209, in _run_asr
+    result = transcribe_file(
+             ^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/asr/pipeline.py", line 152, in transcribe_file
+    audio, sr = load_and_normalize(file_path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/audio/io.py", line 103, in load_and_normalize
+    raise FileNotFoundError(f"الملف غير موجود: {path}")
+FileNotFoundError: الملف غير موجود: /tmp/pytest-of-root/pytest-53/test_missing_audio_file_fails_0/missing.wav
+
+2026-05-13 07:00:33 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:33 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:33 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:00:33 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-53/test_mock_backend_no_model_kwa0/data/diarized/registry.json
+2026-05-13 07:00:33 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-MOCK)
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:00:33 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:00:33 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:00:33 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:00:33 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:33 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:00:33 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-53/test_mock_backend_no_model_kwa0/data/kg/graph.json
+2026-05-13 07:00:33 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-53/test_mock_backend_no_model_kwa0/data/kg/graph_demo.json
+2026-05-13 07:00:33 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-MOCK (job=job_20260513_070033_C-MOCK)
+2026-05-13 07:18:41 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:41 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_health_endpoint0/data
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:41 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_info_endpoint0/data
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:41 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_list_calls_empty0/data
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:41 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_list_calls_populated0/data
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:41 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_get_call_details0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_get_missing_call0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_get_call_entities0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_get_call_events_empty0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_empty_graph0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_populated_graph0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_graph_summary0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_submit_review_for_entity0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_review_persists_in_entity0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_list_pending_reviews0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_list_pending_excludes_rev0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_report_summary0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 1
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | WARNING  | src.api.orchestrator:_run_diarization:171 | diarization فشلت (تعذّر قراءة /tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav: Error opening '/tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.)، نتابع بدونها
+2026-05-13 07:18:42 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: C-7e79ea3ae003.wav (call_id=C-7e79ea3ae003)
+2026-05-13 07:18:42 | ERROR    | src.api.orchestrator:_run_asr:228 | ASR فشلت: تعذّر قراءة /tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav: Error opening '/tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.
+2026-05-13 07:18:42 | ERROR    | src.api.orchestrator:_run_pipeline:129 | ❌ فشل pipeline لـ C-7e79ea3ae003: تعذّر قراءة /tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav: Error opening '/tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_upload_rejects_unsupporte0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_upload_empty_file0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_list_speakers_empty0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | ERROR    | src.api.orchestrator:_run_pipeline:130 | Traceback (most recent call last):
+  File "/tmp/cie_deep/cie/src/audio/io.py", line 112, in load_and_normalize
+    audio, sr = sf.read(str(path), dtype="float32", always_2d=False)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/soundfile.py", line 305, in read
+    with SoundFile(file, 'r', samplerate, channels,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/soundfile.py", line 690, in __init__
+    self._file = self._open(file, mode_int, closefd)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/soundfile.py", line 1265, in _open
+    raise LibsndfileError(err, prefix="Error opening {0!r}: ".format(self.name))
+soundfile.LibsndfileError: Error opening '/tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/cie_deep/cie/src/api/orchestrator.py", line 99, in _run_pipeline
+    transcript = self._run_asr(audio_path, call_id, diarization_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/api/orchestrator.py", line 209, in _run_asr
+    result = transcribe_file(
+             ^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/asr/pipeline.py", line 152, in transcribe_file
+    audio, sr = load_and_normalize(file_path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/audio/io.py", line 114, in load_and_normalize
+    raise AudioLoadError(f"تعذّر قراءة {path}: {e}") from e
+src.audio.io.AudioLoadError: تعذّر قراءة /tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav: Error opening '/tmp/pytest-of-root/pytest-55/test_upload_valid_wav0/data/uploads/C-7e79ea3ae003.wav': Format not recognised.
+
+2026-05-13 07:18:42 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_missing_speaker0/data
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:18:42 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:18:42 | INFO     | src.asr.alignment:align_transcript_with_speakers:284 | لا توجد طوابع كلمات، استخدام التطابق على مستوى القطعة
+2026-05-13 07:18:42 | INFO     | src.asr.alignment:align_transcript_with_speakers:284 | لا توجد طوابع كلمات، استخدام التطابق على مستوى القطعة
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • json: /tmp/pytest-of-root/pytest-55/test_exports_all_formats0/out.json
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • txt: /tmp/pytest-of-root/pytest-55/test_exports_all_formats0/out.txt
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • srt: /tmp/pytest-of-root/pytest-55/test_exports_all_formats0/out.srt
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • vtt: /tmp/pytest-of-root/pytest-55/test_exports_all_formats0/out.vtt
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • csv: /tmp/pytest-of-root/pytest-55/test_exports_all_formats0/out.csv
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • demo: /tmp/pytest-of-root/pytest-55/test_exports_all_formats0/out.demo.json
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • json: /tmp/pytest-of-root/pytest-55/test_json_is_valid0/out.json
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • srt: /tmp/pytest-of-root/pytest-55/test_srt_format0/out.srt
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • vtt: /tmp/pytest-of-root/pytest-55/test_vtt_format0/out.vtt
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • demo: /tmp/pytest-of-root/pytest-55/test_demo_format_matches_seed_0/out.demo.json
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • txt: /tmp/pytest-of-root/pytest-55/test_txt_format_readable0/out.txt
+2026-05-13 07:18:42 | DEBUG    | src.asr.export:export_aligned_transcript:198 |   • csv: /tmp/pytest-of-root/pytest-55/test_csv_has_header_and_rows0/out.csv
+2026-05-13 07:18:42 | WARNING  | src.asr.export:export_aligned_transcript:191 | صيغة غير معروفة: invented
+2026-05-13 07:18:42 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:18:42 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 2 قطعة، ثقة 85.00%
+2026-05-13 07:18:42 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:18:42 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-11.0, peak=-11.0, threshold=-35.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 3 قطعة
+2026-05-13 07:19:01 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 2 متحدث، 2 قطعة
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 2 قطعة، ثقة 85.00%
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-11.0, peak=-11.0, threshold=-35.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 3 قطعة
+2026-05-13 07:19:01 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 2 متحدث، 2 قطعة
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 2 قطعة، ثقة 85.00%
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-11.0, peak=-11.0, threshold=-35.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 3 قطعة
+2026-05-13 07:19:01 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 2 متحدث، 2 قطعة
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 0 قطعة، ثقة 0.00%
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 0 متحدث، 0 قطعة
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:01 | INFO     | src.asr.alignment:align_transcript_with_speakers:284 | لا توجد طوابع كلمات، استخدام التطابق على مستوى القطعة
+2026-05-13 07:19:01 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 0 سطر نهائي
+2026-05-13 07:19:01 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-55/test_saves_and_reads_back0/out.wav (1.00ث، 16000Hz, 16-bit)
+2026-05-13 07:19:01 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-55/test_clips_out_of_range0/clipped.wav (0.00ث، 16000Hz, 16-bit)
+2026-05-13 07:19:01 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-55/test_good_file_passes0/out/good.wav (2.80ث، 16000Hz, 16-bit)
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-7.7, threshold=-194.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-55/test_silent_file_warning0/out/silent.wav (2.00ث، 16000Hz, 16-bit)
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-200.0, threshold=-35.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-7.7, threshold=-194.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-55/test_report_to_dict_serializab0/out/good.wav (2.80ث، 16000Hz, 16-bit)
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-7.7, threshold=-194.0 dB
+2026-05-13 07:19:01 | INFO     | src.audio.pipeline:process_directory:202 | معالجة 2 ملف من /tmp/pytest-of-root/pytest-55/test_processes_multiple_files0/in
+2026-05-13 07:19:01 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-55/test_processes_multiple_files0/out/silent.wav (2.00ث، 16000Hz, 16-bit)
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-200.0, threshold=-35.0 dB
+2026-05-13 07:19:01 | INFO     | src.audio.pipeline:process_directory:213 |   ⚠️ silent.wav (2.0ث)
+2026-05-13 07:19:01 | DEBUG    | src.audio.io:save_audio:167 | حُفظ الصوت: /tmp/pytest-of-root/pytest-55/test_processes_multiple_files0/out/good.wav (2.80ث، 16000Hz, 16-bit)
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-7.7, threshold=-194.0 dB
+2026-05-13 07:19:01 | INFO     | src.audio.pipeline:process_directory:213 |   ✅ good.wav (2.8ث)
+2026-05-13 07:19:01 | WARNING  | src.audio.pipeline:process_directory:199 | لا ملفات صوتية في /tmp/pytest-of-root/pytest-55/test_empty_directory0/empty
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-200.0, threshold=-35.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.1, peak=-9.0, threshold=-35.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-9.0, threshold=-194.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.1, peak=-9.0, threshold=-35.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-13.7, threshold=-194.0 dB
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-46.1, peak=-29.0, threshold=-40.1 dB
+2026-05-13 07:19:01 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.1, peak=-9.0, threshold=-35.0 dB
+2026-05-13 07:19:02 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_index_served0/data
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_index_includes_api_client0/data
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_index_includes_shared0/data
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_all_pages_served0/data
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_assets_served0/data
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_styles_served0/data
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_reviews_page_loads0/data
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-55/test_api_endpoints_still_work0/data
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:02 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:02 | WARNING  | src.diarization.clustering:agglomerative_cluster:84 | n_clusters=100 > عدد القطع 10، نستخدم 10
+2026-05-13 07:19:02 | DEBUG    | src.diarization.clustering:spectral_cluster:147 | Spectral: عدد المجموعات المُقدَّر = 3
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 5 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 5 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-200.0, peak=-200.0, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-10.1, peak=-9.4, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 3 متحدثاً من 4 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = SPK_02
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-9.7, peak=-9.7, threshold=-35.0 dB
+2026-05-13 07:19:02 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 2 متحدثاً من 5 قطعة
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = A
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = B
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_03 = C
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = A
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = B
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_03 = C
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = X
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = SPK_02
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = أحمد
+2026-05-13 07:19:02 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-55/test_save_and_load0/registry.json
+2026-05-13 07:19:02 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = A
+2026-05-13 07:19:02 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_02 = B
+2026-05-13 07:19:03 | WARNING  | src.kg.backends:add_edge:104 | عقدة هدف غير موجودة: p_missing
+2026-05-13 07:19:03 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-55/test_save_and_load1/g.json
+2026-05-13 07:19:03 | INFO     | src.kg.backends:load:266 | حُمِّل الرسم: 2 عقدة، 1 علاقة
+2026-05-13 07:19:03 | INFO     | src.kg.builder:ingest_directory:414 | ⏳ ابتلاع call_0.nlp.json
+2026-05-13 07:19:03 | INFO     | src.kg.builder:ingest_directory:414 | ⏳ ابتلاع call_1.nlp.json
+2026-05-13 07:19:03 | INFO     | src.kg.builder:ingest_directory:414 | ⏳ ابتلاع call_2.nlp.json
+2026-05-13 07:19:03 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 7 عقدة، 4 رابط → /tmp/pytest-of-root/pytest-55/test_export_creates_file0/demo.json
+2026-05-13 07:19:03 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 7 عقدة، 4 رابط → /tmp/pytest-of-root/pytest-55/test_nodes_have_color0/demo.json
+2026-05-13 07:19:03 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 7 عقدة، 4 رابط → /tmp/pytest-of-root/pytest-55/test_links_have_label0/demo.json
+2026-05-13 07:19:03 | INFO     | src.kg.export:export_to_cytoscape:162 | تم التصدير بصيغة Cytoscape → /tmp/pytest-of-root/pytest-55/test_cytoscape_format0/cyto.json
+2026-05-13 07:19:03 | INFO     | src.kg.export:export_to_dot:205 | تم التصدير بصيغة DOT → /tmp/pytest-of-root/pytest-55/test_dot_format0/g.dot
+2026-05-13 07:19:03 | INFO     | src.ingestion.manifest:save_manifest:141 | حُفظ السجل: manifest.json (2 مقطع، 0.00 ساعة)
+2026-05-13 07:19:03 | INFO     | src.ingestion.manifest:save_manifest:141 | حُفظ السجل: m.json (1 مقطع، 0.00 ساعة)
+2026-05-13 07:19:03 | WARNING  | src.ingestion.manifest:merge_manifests:184 | تم تجاهل مقطع مكرر: a
+2026-05-13 07:19:05 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:19:06 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:19:06 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:19:06 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:19:06 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:19:06 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:06 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:19:06 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:19:07 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:07 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:19:07 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:19:07 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:19:07 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:07 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:19:07 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:19:08 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:19:08 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:08 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:19:08 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:19:08 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:19:08 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:08 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:19:08 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 3 كياناً
+2026-05-13 07:19:09 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 1 كياناً
+2026-05-13 07:19:09 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:09 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:19:09 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 2 كياناً
+2026-05-13 07:19:09 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.1, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:09 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:09 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:09 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-55/test_orchestrator_runs_to_comp0/data/diarized/registry.json
+2026-05-13 07:19:09 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-TEST)
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:09 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.1, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:09 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:09 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:09 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:09 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-55/test_orchestrator_runs_to_comp0/data/kg/graph.json
+2026-05-13 07:19:09 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-55/test_orchestrator_runs_to_comp0/data/kg/graph_demo.json
+2026-05-13 07:19:09 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-TEST (job=job_20260513_071909_C-TEST)
+2026-05-13 07:19:09 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.1, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:19:09 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:09 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:09 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-55/test_transcript_segments_saved0/data/diarized/registry.json
+2026-05-13 07:19:09 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-SEG)
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:09 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.1, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:19:09 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:09 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:09 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:10 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:10 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-55/test_transcript_segments_saved0/data/kg/graph.json
+2026-05-13 07:19:10 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-55/test_transcript_segments_saved0/data/kg/graph_demo.json
+2026-05-13 07:19:10 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-SEG (job=job_20260513_071909_C-SEG)
+2026-05-13 07:19:10 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:10 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:10 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:10 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-55/test_nlp_runs_after_asr0/data/diarized/registry.json
+2026-05-13 07:19:10 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-NLP)
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:10 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:10 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:10 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:10 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:10 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-55/test_nlp_runs_after_asr0/data/kg/graph.json
+2026-05-13 07:19:10 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-55/test_nlp_runs_after_asr0/data/kg/graph_demo.json
+2026-05-13 07:19:10 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-NLP (job=job_20260513_071910_C-NLP)
+2026-05-13 07:19:10 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:10 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:10 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:10 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-55/test_kg_built_after_nlp0/data/diarized/registry.json
+2026-05-13 07:19:10 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-KG)
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:10 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:10 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:10 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:10 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:10 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-55/test_kg_built_after_nlp0/data/kg/graph.json
+2026-05-13 07:19:10 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-55/test_kg_built_after_nlp0/data/kg/graph_demo.json
+2026-05-13 07:19:10 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-KG (job=job_20260513_071910_C-KG)
+2026-05-13 07:19:10 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.1, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:10 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:10 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:10 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-55/test_call_summary_works_after_0/data/diarized/registry.json
+2026-05-13 07:19:10 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-SUM)
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:10 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.1, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:10 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:10 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:10 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:10 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:11 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-55/test_call_summary_works_after_0/data/kg/graph.json
+2026-05-13 07:19:11 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-55/test_call_summary_works_after_0/data/kg/graph_demo.json
+2026-05-13 07:19:11 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-SUM (job=job_20260513_071910_C-SUM)
+2026-05-13 07:19:11 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:11 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:11 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:11 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-55/test_job_status_transitions0/data/diarized/registry.json
+2026-05-13 07:19:11 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-JOB)
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:11 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.6, threshold=-35.0 dB
+2026-05-13 07:19:11 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:11 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:11 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:11 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-55/test_job_status_transitions0/data/kg/graph.json
+2026-05-13 07:19:11 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-55/test_job_status_transitions0/data/kg/graph_demo.json
+2026-05-13 07:19:11 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-JOB (job=job_20260513_071911_C-JOB)
+2026-05-13 07:19:11 | WARNING  | src.api.orchestrator:_run_diarization:171 | diarization فشلت (الملف غير موجود: /tmp/pytest-of-root/pytest-55/test_missing_audio_file_fails_0/missing.wav)، نتابع بدونها
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: missing.wav (call_id=C-MISS)
+2026-05-13 07:19:11 | ERROR    | src.api.orchestrator:_run_asr:228 | ASR فشلت: الملف غير موجود: /tmp/pytest-of-root/pytest-55/test_missing_audio_file_fails_0/missing.wav
+2026-05-13 07:19:11 | ERROR    | src.api.orchestrator:_run_pipeline:129 | ❌ فشل pipeline لـ C-MISS: الملف غير موجود: /tmp/pytest-of-root/pytest-55/test_missing_audio_file_fails_0/missing.wav
+2026-05-13 07:19:11 | ERROR    | src.api.orchestrator:_run_pipeline:130 | Traceback (most recent call last):
+  File "/tmp/cie_deep/cie/src/api/orchestrator.py", line 99, in _run_pipeline
+    transcript = self._run_asr(audio_path, call_id, diarization_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/api/orchestrator.py", line 209, in _run_asr
+    result = transcribe_file(
+             ^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/asr/pipeline.py", line 152, in transcribe_file
+    audio, sr = load_and_normalize(file_path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cie_deep/cie/src/audio/io.py", line 103, in load_and_normalize
+    raise FileNotFoundError(f"الملف غير موجود: {path}")
+FileNotFoundError: الملف غير موجود: /tmp/pytest-of-root/pytest-55/test_missing_audio_file_fails_0/missing.wav
+
+2026-05-13 07:19:11 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:19:11 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:11 | DEBUG    | src.diarization.registry:register:163 | سُجِّل متحدث جديد: SPK_01 = SPK_01
+2026-05-13 07:19:11 | INFO     | src.diarization.registry:save:356 | حُفظت قاعدة البصمات: 1 متحدث في /tmp/pytest-of-root/pytest-55/test_mock_backend_no_model_kwa0/data/diarized/registry.json
+2026-05-13 07:19:11 | INFO     | src.diarization.registry:load:394 | حُمِّلت قاعدة البصمات: 1 متحدث
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_file:149 | معالجة: test.wav (call_id=C-MOCK)
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:80 | بدء التفريغ بـ mock...
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:87 |   • تم: 1 قطعة، ثقة 85.00%
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:92 | بدء فصل المتحدثين...
+2026-05-13 07:19:11 | DEBUG    | src.audio.vad:energy_vad:161 | VAD adaptive: floor=-20.2, peak=-19.5, threshold=-35.0 dB
+2026-05-13 07:19:11 | DEBUG    | src.diarization.pipeline:diarize_audio:261 | اكتُشف 1 متحدثاً من 2 قطعة
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:101 |   • تم: 1 متحدث، 1 قطعة
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:104 | دمج التفريغ مع المتحدثين...
+2026-05-13 07:19:11 | INFO     | src.asr.pipeline:transcribe_audio:110 |   • تم: 1 سطر نهائي
+2026-05-13 07:19:11 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:11 | DEBUG    | src.nlp.pipeline:analyze:111 | استُخرج 0 كياناً
+2026-05-13 07:19:11 | INFO     | src.kg.backends:save:238 | حُفظ الرسم: 2 عقدة، 1 علاقة → /tmp/pytest-of-root/pytest-55/test_mock_backend_no_model_kwa0/data/kg/graph.json
+2026-05-13 07:19:11 | INFO     | src.kg.export:export_to_demo_format:98 | تم التصدير بصيغة demo: 2 عقدة، 1 رابط → /tmp/pytest-of-root/pytest-55/test_mock_backend_no_model_kwa0/data/kg/graph_demo.json
+2026-05-13 07:19:11 | INFO     | src.api.orchestrator:_run_pipeline:126 | ✅ اكتملت معالجة C-MOCK (job=job_20260513_071911_C-MOCK)
+2026-05-13 07:19:21 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:21 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:21 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/cie_e2e
+2026-05-13 07:19:21 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 3
+2026-05-13 07:19:21 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:21 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:25 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:40 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:40 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:40 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/cie_e2e
+2026-05-13 07:19:40 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 3
+2026-05-13 07:19:40 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:40 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:44 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:50 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-56/test_index_served0/data
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-56/test_index_includes_api_client0/data
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-56/test_index_includes_shared0/data
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-56/test_all_pages_served0/data
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-56/test_assets_served0/data
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-56/test_styles_served0/data
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-56/test_reviews_page_loads0/data
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:<module>:99 |    ديمو ثابت من: /tmp/cie_deep/cie/demo
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:41 | 🚀 تشغيل Call Intelligence Engine API
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:42 |    data_root: /tmp/pytest-of-root/pytest-56/test_api_endpoints_still_work0/data
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:59 |    مكالمات معروفة: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:60 |    متحدثون: 0
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:61 |    Whisper backend: mock
+2026-05-13 07:19:50 | INFO     | src.api.main:lifespan:68 | ⏹️  إغلاق Call Intelligence Engine API

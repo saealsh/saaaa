@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المتحدثون · Call Intelligence Engine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .voiceprint-bars {
+    display: flex; align-items: flex-end;
+    gap: 2px; height: 28px;
+    padding: 4px 8px;
+    background: var(--bg-2);
+    border-radius: 6px;
+  }
+  .vp-bar { flex: 1; background: var(--accent); border-radius: 1px; opacity: 0.8; min-width: 2px; }
+</style>
+</head>
+<body>
+
+<main class="app">
+  <div id="breadcrumb"></div>
+
+  <div id="list-view">
+    <section class="page-head">
+      <div>
+        <h1 class="page-title">قائمة <span class="accent-text">المتحدثين</span></h1>
+        <p class="page-subtitle">كل المتحدثين المكتشفين ببصماتهم الصوتية وإحصائياتهم الكاملة. اضغط على أي متحدث لعرض ملفه الكامل.</p>
+      </div>
+      <div class="page-meta">
+        <div>TOTAL · <strong id="total">—</strong></div>
+        <div style="margin-top: 4px;">STABLE · <strong id="stable">—</strong></div>
+      </div>
+    </section>
+
+    <div class="search-bar">
+      <input type="text" class="search-input" id="search" placeholder="ابحث عن متحدث...">
+      <div class="btn-group">
+        <span class="filter-chip active" data-filter="all">الكل</span>
+        <span class="filter-chip" data-filter="stable">بصمة ثابتة</span>
+        <span class="filter-chip" data-filter="unstable">غير مستقرة</span>
+        <span class="filter-chip" data-filter="new">جديد</span>
+      </div>
+    </div>
+
+    <div class="cards-grid" id="speakers-grid"></div>
+  </div>
+
+  <div id="detail-view" style="display:none;">
+    <section class="page-head">
+      <div style="display: flex; align-items: center; gap: 20px;">
+        <div class="speaker-av" id="d-avatar" style="width: 72px; height: 72px; font-size: 22px; border-radius: 16px;"></div>
+        <div>
+          <h1 class="page-title" style="font-size: 26px;" id="d-name">—</h1>
+          <p class="page-subtitle" id="d-role">—</p>
+        </div>
+      </div>
+      <div class="btn-group">
+        <button class="btn" onclick="showList()">← العودة للقائمة</button>
+        <button class="btn primary">تصدير الملف</button>
+      </div>
+    </section>
+
+    <section class="metrics">
+      <div class="metric"><div class="metric-label">// Calls</div><div class="metric-value" id="d-calls">—</div><div class="metric-delta" id="d-calls-label">—</div></div>
+      <div class="metric"><div class="metric-label">// Total Minutes</div><div class="metric-value" id="d-minutes">—</div><div class="metric-delta">AIR TIME</div></div>
+      <div class="metric"><div class="metric-label">// Words</div><div class="metric-value" id="d-words">—</div><div class="metric-delta">SPOKEN</div></div>
+      <div class="metric"><div class="metric-label">// Avg Confidence</div><div class="metric-value" id="d-conf">—</div><div class="metric-delta" id="d-conf-label">—</div></div>
+    </section>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px;">
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title">البصمة الصوتية</div>
+          <div class="panel-subtitle" id="d-vp-status">—</div>
+        </div>
+        <div class="panel-body">
+          <div class="voiceprint-bars" id="d-voiceprint" style="margin-bottom: 14px;"></div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+            <div><div style="font-size: 11px; color: var(--text-3); margin-bottom: 4px;">التردد الأساسي</div><div style="font-family: var(--font-mono); font-weight: 500; direction: ltr;">124 Hz</div></div>
+            <div><div style="font-size: 11px; color: var(--text-3); margin-bottom: 4px;">النطاق</div><div style="font-family: var(--font-mono); font-weight: 500; direction: ltr;">85–220 Hz</div></div>
+            <div><div style="font-size: 11px; color: var(--text-3); margin-bottom: 4px;">جودة الإشارة</div><div style="font-family: var(--font-mono); font-weight: 500; direction: ltr;">SNR 18.4 dB</div></div>
+            <div><div style="font-size: 11px; color: var(--text-3); margin-bottom: 4px;">اللهجة</div><div style="font-family: var(--font-mono); font-weight: 500;">خليجية</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title">السجل الزمني</div>
+          <div class="panel-subtitle">ACTIVITY</div>
+        </div>
+        <div class="panel-body">
+          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border);"><span style="font-size: 12px; color: var(--text-3);">أول ظهور</span><span style="font-family: var(--font-mono); font-size: 13px; direction: ltr;" id="d-first">—</span></div>
+          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border);"><span style="font-size: 12px; color: var(--text-3);">آخر ظهور</span><span style="font-family: var(--font-mono); font-size: 13px; direction: ltr;" id="d-last">—</span></div>
+          <div style="display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border);"><span style="font-size: 12px; color: var(--text-3);">أكثر كلمة ذُكرت</span><span style="font-weight: 500; font-size: 13px;">الشحنة</span></div>
+          <div style="display: flex; justify-content: space-between; padding: 8px 0;"><span style="font-size: 12px; color: var(--text-3);">شريك التواصل الأكثر</span><span style="font-weight: 500; font-size: 13px;" id="d-top-partner">—</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-title"><h2><span class="section-accent">//</span>المكالمات التي ظهر فيها</h2></div>
+
+    <div class="panel">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th style="width: 90px;">المعرّف</th>
+            <th>العنوان</th>
+            <th>المتحدثون الآخرون</th>
+            <th>التاريخ</th>
+            <th>الدقة</th>
+          </tr>
+        </thead>
+        <tbody id="d-calls-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</main>
+
+<script src="assets/shared.js"></script>
+<script src="assets/api-client.js"></script>
+<script>
+  mountTopbar('speakers');
+
+  document.getElementById('breadcrumb').innerHTML = buildBreadcrumb([
+    { label: 'الرئيسية', url: 'index.html' },
+    { label: 'المتحدثون' }
+  ]);
+
+  const listView = document.getElementById('list-view');
+  const detailView = document.getElementById('detail-view');
+  let allSpeakers = [];
+
+  function buildVoiceprint(containerId, seed = 1) {
+    const el = document.getElementById(containerId);
+    el.innerHTML = '';
+    for (let i = 0; i < 40; i++) {
+      const bar = document.createElement('div');
+      bar.className = 'vp-bar';
+      const h = 4 + Math.abs(Math.sin(i * 0.3 * seed) + Math.cos(i * 0.5)) * 8 + Math.random() * 4;
+      bar.style.height = h + 'px';
+      el.appendChild(bar);
+    }
+  }
+
+  async function renderList(filter = 'all', search = '') {
+    const grid = document.getElementById('speakers-grid');
+    showLoading(grid);
+
+    try {
+      const params = {};
+      if (filter !== 'all') params.filter = filter;
+      if (search) params.search = search;
+
+      const speakers = await api.speakers(params);
+      allSpeakers = speakers;
+
+      // Update stats (fetch all without filter for accurate counts)
+      const total = await api.speakers();
+      document.getElementById('total').textContent = total.length;
+      document.getElementById('stable').textContent =
+        total.filter(s => s.voiceprint_status === 'stable').length;
+
+      grid.innerHTML = '';
+      if (speakers.length === 0) {
+        grid.innerHTML = `<div class="empty" style="grid-column: 1 / -1;">لا يوجد متحدثون مطابقون</div>`;
+        return;
+      }
+
+      speakers.forEach((s, idx) => {
+        const card = document.createElement('div');
+        card.className = 'speaker-card';
+        card.onclick = () => showDetail(s.id);
+
+        const vpBadge = s.voiceprint_status === 'stable'
+          ? '<span class="badge badge-green">● بصمة ثابتة</span>'
+          : s.voiceprint_status === 'new'
+          ? '<span class="badge badge-accent">◆ جديد</span>'
+          : '<span class="badge badge-amber">◆ غير مستقرة</span>';
+
+        card.innerHTML = `
+          <div class="speaker-head">
+            <div class="speaker-av user-av ${s.color}">${s.initials}</div>
+            <div style="flex: 1;">
+              <div class="speaker-name">${s.name}</div>
+              <div class="speaker-id">${s.id}</div>
+            </div>
+          </div>
+          <div style="margin-bottom: 12px;">${vpBadge}</div>
+          <div style="font-size: 12px; color: var(--text-2); margin-bottom: 14px;">${s.role || '—'}</div>
+          <div class="voiceprint-bars" id="vp-${idx}"></div>
+          <div class="speaker-stats">
+            <div class="stat-item"><div class="v">${s.total_calls}</div><div class="l">CALLS</div></div>
+            <div class="stat-item"><div class="v">${s.total_minutes}m</div><div class="l">MINUTES</div></div>
+            <div class="stat-item"><div class="v">${s.avg_confidence}%</div><div class="l">ACCURACY</div></div>
+          </div>
+        `;
+        grid.appendChild(card);
+        buildVoiceprint(`vp-${idx}`, idx + 1);
+      });
+    } catch (e) {
+      grid.innerHTML = `<div class="empty" style="grid-column: 1 / -1;">لا يمكن تحميل المتحدثين — تحقق من الخادم</div>`;
+    }
+  }
+
+  document.querySelectorAll('.filter-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      renderList(chip.dataset.filter, document.getElementById('search').value);
+    });
+  });
+
+  let searchTimer;
+  document.getElementById('search').addEventListener('input', (e) => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => {
+      const filter = document.querySelector('.filter-chip.active')?.dataset.filter || 'all';
+      renderList(filter, e.target.value);
+    }, 250);
+  });
+
+  async function showDetail(id) {
+    try {
+      const s = await api.speaker(id);
+
+      document.getElementById('breadcrumb').innerHTML = buildBreadcrumb([
+        { label: 'الرئيسية', url: 'index.html' },
+        { label: 'المتحدثون', url: 'speakers.html' },
+        { label: s.name }
+      ]);
+
+      const avatarEl = document.getElementById('d-avatar');
+      avatarEl.className = `speaker-av user-av ${s.color}`;
+      avatarEl.style.cssText = 'width: 72px; height: 72px; font-size: 22px; border-radius: 16px;';
+      avatarEl.textContent = s.initials;
+
+      document.getElementById('d-name').textContent = s.name;
+      document.getElementById('d-role').textContent = `${s.role || '—'} · ${s.id}`;
+      document.getElementById('d-calls').textContent = s.total_calls;
+
+      // Get total calls count for label
+      const allCalls = await api.calls();
+      document.getElementById('d-calls-label').textContent = `${s.total_calls} من أصل ${allCalls.length}`;
+
+      document.getElementById('d-minutes').textContent = s.total_minutes + 'm';
+      document.getElementById('d-words').textContent = formatNumber(s.total_words);
+      document.getElementById('d-conf').textContent = s.avg_confidence + '%';
+      const cLabel = s.avg_confidence >= 93 ? '✓ عالية' : s.avg_confidence >= 88 ? '◆ متوسطة' : '⚠ منخفضة';
+      document.getElementById('d-conf-label').textContent = cLabel;
+
+      const vpStatus = s.voiceprint_status === 'stable' ? '✓ STABLE SIGNATURE' :
+                       s.voiceprint_status === 'new' ? '◆ NEW VOICE' : '⚠ UNSTABLE';
+      document.getElementById('d-vp-status').textContent = vpStatus;
+
+      buildVoiceprint('d-voiceprint', Math.random() * 5 + 1);
+
+      document.getElementById('d-first').textContent = s.first_seen || '—';
+      document.getElementById('d-last').textContent = s.last_seen || '—';
+
+      // Get speaker's calls
+      const speakerCalls = await api.speakerCalls(s.id);
+
+      // Top partner
+      const coSpeakers = {};
+      speakerCalls.forEach(c => {
+        c.speakers.forEach(other => {
+          if (other !== s.name) coSpeakers[other] = (coSpeakers[other] || 0) + 1;
+        });
+      });
+      const topPartner = Object.entries(coSpeakers).sort((a, b) => b[1] - a[1])[0];
+      document.getElementById('d-top-partner').textContent =
+        topPartner ? `${topPartner[0]} (${topPartner[1]}×)` : '—';
+
+      // Render calls table
+      const tbody = document.getElementById('d-calls-tbody');
+      tbody.innerHTML = '';
+      speakerCalls.forEach(c => {
+        const others = c.speakers.filter(sp => sp !== s.name);
+        const tr = document.createElement('tr');
+        tr.onclick = () => window.location.href = `calls.html?id=${c.id}`;
+        tr.innerHTML = `
+          <td><span class="id-cell">${c.id}</span></td>
+          <td><div style="font-weight: 500;">${c.title}</div><div style="font-size: 11px; color: var(--text-3);">${c.topic || ''}</div></td>
+          <td>
+            <div style="display: flex;">
+              ${others.slice(0, 3).map(sp => {
+                const color = speakerColorClassSync(sp, allSpeakers);
+                return `<span class="user-av ${color}" style="margin-left: -6px; width: 26px; height: 26px; font-size: 10px;">${sp.substring(0,2)}</span>`;
+              }).join('')}
+            </div>
+          </td>
+          <td style="font-family: var(--font-mono); font-size: 12px; color: var(--text-2); direction: ltr;">${c.date}</td>
+          <td><span style="font-family: var(--font-mono); color: ${confidenceColor(c.confidence)}; direction: ltr; display: inline-block;">${c.confidence}%</span></td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      listView.style.display = 'none';
+      detailView.style.display = 'block';
+      history.replaceState(null, '', `speakers.html?id=${s.id}`);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (e) {
+      alert('لا يمكن تحميل المتحدث');
+    }
+  }
+
+  function showList() {
+    detailView.style.display = 'none';
+    listView.style.display = 'block';
+    document.getElementById('breadcrumb').innerHTML = buildBreadcrumb([
+      { label: 'الرئيسية', url: 'index.html' },
+      { label: 'المتحدثون' }
+    ]);
+    history.replaceState(null, '', 'speakers.html');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  window.showList = showList;
+
+  renderList();
+
+  const urlId = getQueryParam('id');
+  if (urlId) showDetail(urlId);
+</script>
+</body>
+</html>

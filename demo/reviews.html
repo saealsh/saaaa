@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التدقيق البشري · Call Intelligence Engine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .review-panel{background:var(--bg-2);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:16px;overflow:hidden}
+  .review-head{padding:16px 20px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,0.02)}
+  .review-entity{padding:18px 20px;border-bottom:1px solid var(--border);display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start}
+  .review-entity:last-child{border-bottom:none}
+  .review-entity-text{font-size:17px;font-weight:600;color:var(--text-1);margin-bottom:6px}
+  .review-entity-context{font-size:13px;color:var(--text-3);line-height:1.6;font-style:italic;margin-bottom:8px;padding:6px 10px;background:var(--bg-3);border-radius:6px;border-right:2px solid var(--accent)}
+  .review-entity-meta{display:flex;gap:12px;align-items:center;font-size:12px;color:var(--text-3);flex-wrap:wrap}
+  .entity-type-badge{padding:3px 10px;border-radius:12px;font-size:11px;font-weight:600;text-transform:uppercase;font-family:'JetBrains Mono',monospace}
+  .entity-type-PERSON{background:rgba(155,89,182,0.15);color:#d4a8ff}
+  .entity-type-LOCATION{background:rgba(245,166,35,0.15);color:var(--amber)}
+  .entity-type-DATE,.entity-type-TIME{background:rgba(102,187,240,0.15);color:var(--blue)}
+  .entity-type-ORGANIZATION{background:rgba(255,99,132,0.15);color:var(--coral)}
+  .entity-type-MONEY{background:rgba(34,197,94,0.15);color:var(--green)}
+  .entity-type-KEYWORD{background:rgba(239,68,68,0.15);color:var(--red)}
+  .review-actions{display:flex;flex-direction:column;gap:6px;min-width:130px}
+  .btn-review{padding:8px 14px;border-radius:6px;border:1px solid var(--border);background:var(--bg-3);color:var(--text-2);cursor:pointer;font-size:13px;font-family:'IBM Plex Sans Arabic',sans-serif;transition:all 0.15s}
+  .btn-review:hover{background:var(--bg-1);border-color:var(--text-3)}
+  .btn-review.confirm{border-color:rgba(34,197,94,0.4);color:var(--green)}
+  .btn-review.confirm:hover{background:rgba(34,197,94,0.1)}
+  .btn-review.reject{border-color:rgba(239,68,68,0.4);color:var(--red)}
+  .btn-review.reject:hover{background:rgba(239,68,68,0.1)}
+  .btn-review.edit{border-color:rgba(245,166,35,0.4);color:var(--amber)}
+  .btn-review.edit:hover{background:rgba(245,166,35,0.1)}
+  .confidence-bar{width:80px;height:4px;background:var(--bg-3);border-radius:2px;overflow:hidden;display:inline-block}
+  .confidence-fill{height:100%;border-radius:2px}
+  .confidence-low{background:var(--red)}
+  .confidence-mid{background:var(--amber)}
+  .confidence-high{background:var(--green)}
+  .empty-state{padding:60px 20px;text-align:center;color:var(--text-3)}
+  .empty-state code{background:var(--bg-3);padding:4px 8px;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:13px}
+  .filter-bar{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+  .filter-btn{padding:8px 14px;border:1px solid var(--border);border-radius:6px;background:transparent;color:var(--text-3);cursor:pointer;font-size:13px;font-family:inherit}
+  .filter-btn.active{background:var(--accent);color:white;border-color:var(--accent)}
+  .stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+  .stat-card{background:var(--bg-2);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+  .stat-value{font-size:28px;font-weight:700;color:var(--text-1);font-family:'JetBrains Mono',monospace}
+  .stat-label{font-size:12px;color:var(--text-3);text-transform:uppercase;letter-spacing:0.5px;margin-top:4px}
+</style>
+</head>
+<body>
+
+<main class="app">
+  <section class="page-head">
+    <div>
+      <h1 class="page-title">التدقيق البشري · <span class="accent-text">Human-in-the-Loop</span></h1>
+      <p class="page-subtitle">راجع الكيانات المستخرجة من المكالمات. الكيانات ذات الثقة المنخفضة تظهر أولاً.</p>
+    </div>
+    <div class="page-meta">
+      <div>STATUS · <strong id="hitl-mode">جارٍ التحميل...</strong></div>
+    </div>
+  </section>
+
+  <section class="stats-row">
+    <div class="stat-card"><div class="stat-value" id="stat-pending">—</div><div class="stat-label">تحتاج مراجعة</div></div>
+    <div class="stat-card"><div class="stat-value" id="stat-low-conf">—</div><div class="stat-label">ثقة منخفضة</div></div>
+    <div class="stat-card"><div class="stat-value" id="stat-calls">—</div><div class="stat-label">مكالمات</div></div>
+    <div class="stat-card"><div class="stat-value" id="stat-reviewer">—</div><div class="stat-label">المراجع</div></div>
+  </section>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">الكل</button>
+    <button class="filter-btn" data-filter="PERSON">أشخاص</button>
+    <button class="filter-btn" data-filter="LOCATION">أماكن</button>
+    <button class="filter-btn" data-filter="DATE">تواريخ</button>
+    <button class="filter-btn" data-filter="ORGANIZATION">منظمات</button>
+    <button class="filter-btn" data-filter="low-confidence">ثقة منخفضة</button>
+  </div>
+
+  <div id="reviews-container">
+    <div class="empty-state">جارٍ التحميل...</div>
+  </div>
+</main>
+
+<script src="assets/shared.js"></script>
+<script src="assets/api-client.js"></script>
+<script>
+mountTopbar('reviews');
+
+let currentFilter = 'all';
+let allItems = [];
+const reviewerName = localStorage.getItem('cie_reviewer') || prompt('اسمك (للتوقيع على المراجعات):', 'مدقّق') || 'مستخدم';
+localStorage.setItem('cie_reviewer', reviewerName);
+
+async function loadReviews() {
+  const container = document.getElementById('reviews-container');
+  const modeEl = document.getElementById('hitl-mode');
+
+  // ننتظر فحص الاتصال
+  await new Promise(r => setTimeout(r, 800));
+
+  if (window.CIE_API && window.CIE_API.isLive()) {
+    modeEl.textContent = '🟢 متصل';
+    modeEl.style.color = 'var(--green)';
+    try {
+      const data = await window.api.getPendingReviews(200);
+      allItems = data.items || [];
+      renderItems();
+      updateStats();
+    } catch (e) {
+      container.innerHTML = `<div class="empty-state">⚠️ خطأ في التحميل: ${e.message}</div>`;
+    }
+  } else {
+    modeEl.textContent = '🟠 وضع الديمو';
+    modeEl.style.color = 'var(--amber)';
+    container.innerHTML = `
+      <div class="empty-state">
+        <h3 style="margin-bottom:12px">⚠️ التدقيق البشري يحتاج اتصالاً بالـ API</h3>
+        <p>هذه الصفحة تتطلب FastAPI backend الحقيقي.</p>
+        <p style="margin-top:14px;font-size:13px">شغّل: <code>python scripts/run_api.py</code></p>
+        <p style="margin-top:10px;font-size:13px">ثم افتح: <code>http://localhost:8000/reviews.html</code></p>
+      </div>`;
+  }
+}
+
+function renderItems() {
+  const container = document.getElementById('reviews-container');
+  let items = [...allItems];
+
+  if (currentFilter === 'low-confidence') {
+    items = items.filter(i => i.confidence < 0.85);
+  } else if (currentFilter !== 'all') {
+    items = items.filter(i => i.type === currentFilter);
+  }
+
+  if (items.length === 0) {
+    container.innerHTML = `
+      <div class="empty-state">
+        <h3>✓ لا كيانات معلَّقة في هذا الفلتر</h3>
+        <p>كل الكيانات راجعت. ارفع مكالمة جديدة من <a href="uploads.html" style="color:var(--accent)">صفحة الرفع</a>.</p>
+      </div>`;
+    return;
+  }
+
+  // تجميع حسب المكالمة
+  const byCall = {};
+  items.forEach(i => { (byCall[i.call_id] = byCall[i.call_id] || []).push(i); });
+
+  container.innerHTML = Object.entries(byCall).map(([cid, ents]) => `
+    <div class="review-panel">
+      <div class="review-head">
+        <div>
+          <div style="font-size:13px;color:var(--text-3);margin-bottom:4px">مكالمة</div>
+          <div style="font-weight:600;font-family:'JetBrains Mono',monospace">
+            <a href="calls.html?id=${cid}" style="color:var(--accent)">${cid}</a>
+          </div>
+        </div>
+        <div style="font-size:13px;color:var(--text-3)">${ents.length} كيان</div>
+      </div>
+      ${ents.map(renderEntity).join('')}
+    </div>`).join('');
+}
+
+function renderEntity(entity) {
+  const conf = (entity.confidence * 100).toFixed(0);
+  const confClass = entity.confidence < 0.75 ? 'low' : (entity.confidence < 0.9 ? 'mid' : 'high');
+  const escText = (entity.text || '').replace(/'/g, "&#39;").replace(/"/g, '&quot;');
+  return `
+    <div class="review-entity" data-entity-id="${entity.entity_id}">
+      <div>
+        <div class="review-entity-text">${entity.text}</div>
+        ${entity.context ? `<div class="review-entity-context">${entity.context}</div>` : ''}
+        <div class="review-entity-meta">
+          <span class="entity-type-badge entity-type-${entity.type}">${entity.type}</span>
+          <span>ثقة: ${conf}%</span>
+          <span class="confidence-bar">
+            <span class="confidence-fill confidence-${confClass}" style="width:${conf}%"></span>
+          </span>
+        </div>
+      </div>
+      <div class="review-actions">
+        <button class="btn-review confirm" data-action="confirm" data-call="${entity.call_id}" data-eid="${entity.entity_id}">
+          ✓ تأكيد
+        </button>
+        <button class="btn-review edit" data-action="edit" data-call="${entity.call_id}" data-eid="${entity.entity_id}" data-text="${escText}">
+          ✎ تعديل
+        </button>
+        <button class="btn-review reject" data-action="reject" data-call="${entity.call_id}" data-eid="${entity.entity_id}">
+          ✕ رفض
+        </button>
+      </div>
+    </div>`;
+}
+
+function updateStats() {
+  document.getElementById('stat-pending').textContent = allItems.length;
+  document.getElementById('stat-low-conf').textContent = allItems.filter(i => i.confidence < 0.85).length;
+  document.getElementById('stat-calls').textContent = new Set(allItems.map(i => i.call_id)).size;
+  document.getElementById('stat-reviewer').textContent = reviewerName;
+}
+
+async function submitReview(callId, entityId, status, edits) {
+  try {
+    const body = { review_status: status, reviewed_by: reviewerName };
+    if (edits) body.edits = edits;
+    await window.api.submitReview(callId, entityId, body);
+    allItems = allItems.filter(i => i.entity_id !== entityId);
+    renderItems();
+    updateStats();
+    const msg = { confirmed: '✓ تم التأكيد', rejected: '✕ تم الرفض', edited: '✎ تم التعديل' };
+    showToast(msg[status] || '✓ تم');
+  } catch (e) {
+    showToast('❌ خطأ: ' + e.message, 'error');
+  }
+}
+
+function showToast(msg, type) {
+  const t = document.createElement('div');
+  t.style.cssText = `position:fixed;bottom:24px;right:24px;background:${type === 'error' ? 'var(--red)' : 'var(--green)'};color:white;padding:12px 20px;border-radius:8px;font-size:14px;z-index:1000;box-shadow:0 4px 16px rgba(0,0,0,0.3)`;
+  t.textContent = msg;
+  document.body.appendChild(t);
+  setTimeout(() => t.remove(), 2500);
+}
+
+// Event delegation للأزرار
+document.getElementById('reviews-container').addEventListener('click', (e) => {
+  const btn = e.target.closest('.btn-review');
+  if (!btn) return;
+  const action = btn.dataset.action;
+  const callId = btn.dataset.call;
+  const eid = btn.dataset.eid;
+
+  if (action === 'confirm') submitReview(callId, eid, 'confirmed');
+  else if (action === 'reject') submitReview(callId, eid, 'rejected');
+  else if (action === 'edit') {
+    const newText = prompt('النص المعدَّل:', btn.dataset.text);
+    if (newText && newText !== btn.dataset.text) {
+      submitReview(callId, eid, 'edited', { text: newText });
+    }
+  }
+});
+
+// Filters
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    renderItems();
+  });
+});
+
+loadReviews();
+</script>
+
+</body>
+</html>
